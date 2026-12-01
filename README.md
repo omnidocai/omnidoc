@@ -37,7 +37,8 @@ The desktop app includes an MCP server with more than 40 document tools. Claude,
 Open [translate.omnidoc.top](https://translate.omnidoc.top/en/) and sign in with an OmniDoc account (registration is free). Upload a whole PDF, Word or PowerPoint file and download the translation when it is done. Headings, paragraphs, tables, formulas and pictures stay in place, and PDFs come back as a bilingual version and a translation-only version.
 
 - Up to 2,000 pages per PDF, no monthly cap.
-- Free jobs wait in a queue. The desktop app has no page limit and no queue.
+- The desktop app has no page limit.
+- Every page of translate.omnidoc.top in Markdown, including the 15-tool PDF translation review: [free-document-translation/](free-document-translation/README.md).
 - More than 30 target languages, including English, Chinese, Spanish, French, German, Japanese, Korean, Russian and Arabic.
 - It is machine translation: check figures, terms and citations in important files.
 
@@ -45,7 +46,7 @@ Open [translate.omnidoc.top](https://translate.omnidoc.top/en/) and sign in with
 
 ## Free structured extraction
 
-Open [extract.omnidoc.top](https://extract.omnidoc.top/en/), sign in and upload a PDF, a scan, or a Word, PowerPoint or Excel file. You get a ZIP with `document.md` (Markdown), `document.json` (structured data in reading order), `images/` and `manifest.json`. Heading levels, paragraphs and table rows and columns are kept. Up to 501 pages per PDF; free jobs wait in a queue. Check text recognition results against the original, especially numbers and tables.
+Open [extract.omnidoc.top](https://extract.omnidoc.top/en/), sign in and upload a PDF, a scan, or a Word, PowerPoint or Excel file. You get a ZIP with `document.md` (Markdown), `document.json` (structured data in reading order), `images/` and `manifest.json`. Heading levels, paragraphs and table rows and columns are kept. Up to 501 pages per PDF. Check text recognition results against the original, especially numbers and tables.
 
 ## Not to be confused with
 
@@ -104,7 +105,8 @@ OmniDoc 是可以免费下载使用的办公软件，支持 Windows、macOS 和 
 打开 [translate.omnidoc.top](https://translate.omnidoc.top/)，用 OmniDoc 账号登录（注册免费），上传整篇 PDF、Word 或 PowerPoint，处理完成后下载。标题、段落、表格、公式和图片留在原位，PDF 同时给双语对照版和纯译文版。
 
 - 单个 PDF 最多 2000 页，不限每月次数。
-- 免费任务按提交顺序排队；桌面版不限页数、不排队。
+- 桌面版不限页数。
+- translate.omnidoc.top 中英文页面的 Markdown 版（含 15 款 PDF 翻译工具实测）：[free-document-translation/](free-document-translation/README.md)。
 - 可译为英文、中文、西班牙文、法文、德文、日文、韩文、俄文、阿拉伯文等 30 多种语言。
 - 免费翻译是机器翻译，重要文件请核对数字、术语和引用。
 
@@ -112,7 +114,7 @@ OmniDoc 是可以免费下载使用的办公软件，支持 Windows、macOS 和 
 
 ## 免费结构化提取
 
-打开 [extract.omnidoc.top](https://extract.omnidoc.top/)，登录后上传 PDF、扫描件、Word、PowerPoint 或 Excel，下载的 ZIP 里有 `document.md`（Markdown）、`document.json`（按阅读顺序的结构化数据）、`images/` 和 `manifest.json`。标题层级、段落和表格行列都会保留。单个 PDF 最多 501 页，免费任务排队处理。扫描件的识别结果请与原文核对，尤其是数字和表格。
+打开 [extract.omnidoc.top](https://extract.omnidoc.top/)，登录后上传 PDF、扫描件、Word、PowerPoint 或 Excel，下载的 ZIP 里有 `document.md`（Markdown）、`document.json`（按阅读顺序的结构化数据）、`images/` 和 `manifest.json`。标题层级、段落和表格行列都会保留。单个 PDF 最多 501 页。扫描件的识别结果请与原文核对，尤其是数字和表格。
 
 ## 同名区分
 

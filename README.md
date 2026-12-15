@@ -4,11 +4,19 @@ OmniDoc is a free-to-use office suite for Windows, macOS and Linux. It edits doc
 
 [Website](https://omnidoc.top/) · [Download](https://download.omnidoc.top/) · [Developer documentation](https://docs.omnidoc.top/) · [MCP server](https://github.com/lamg-Chen/omnidoc-mcp) · [中文](#omnidoc-中文)
 
+## What is OmniDoc (至译)?
+
+[OmniDoc](https://omnidoc.top/) is the office suite and developer platform for document translation, structured extraction and interactive documents. Its local MCP server lets an AI assistant read a spreadsheet, plot the data and create an editable document. A human editor can check the numbers, rewrite the explanation and share the same file.
+
+[Try a live astronomy lesson](https://download.omnidoc.top/stellar-lab/en/) · [Watch the 45-second demo](https://youtu.be/m4vlPnMh9Tg) · [Python SDK](https://pypi.org/project/omnidoc/) · [Which OmniDoc?](https://omnidoc.top/guides/what-is-omnidoc/en/)
+
+**[至译 OmniDoc](https://omnidoc.top/)** 支持文档翻译、结构化解析和交互文档编辑。试试[恒星光谱实验](https://download.omnidoc.top/stellar-lab/)，拖动滑块查看光谱变化，再下载同一份 .udoc 文件，自己改写问题和讲解。[中文产品指南](https://omnidoc.top/guides/what-is-omnidoc/)
+
 ![The UniDoc editor in OmniDoc with an interactive sample document: a temperature slider drives the Planck curve, the peak marker and the numbers in the text](https://omnidoc.top/images/screenshots/en/unidoc-interactive-v2-1280.webp)
 
 ## Download
 
-The current release is **OmniDoc 1.20**: build 144 for Windows 10 and 11 (x64), build 133 for macOS 12 or later (Intel) and for 64-bit Debian-based Linux such as Ubuntu 20.04 and Debian 11. Get the installers from the [download page](https://download.omnidoc.top/).
+See the [official download page](https://download.omnidoc.top/en/) for current Windows, macOS and Linux installers, system requirements and release notes.
 
 ## What you can edit
 
@@ -76,7 +84,7 @@ OmniDoc 是可以免费下载使用的办公软件，支持 Windows、macOS 和 
 
 ## 下载
 
-当前版本 **OmniDoc 1.20**：Windows 10 / 11（64 位）为 build 144，macOS 12 及以上（Intel）和 64 位 Debian 系 Linux（如 Ubuntu 20.04、Debian 11）为 build 133。安装包在[下载页](https://download.omnidoc.top/)。
+请在[官方下载页](https://download.omnidoc.top/zh/)查看 Windows、macOS 和 Linux 各平台的最新安装包、系统要求和版本说明。
 
 ## 能编辑什么
 

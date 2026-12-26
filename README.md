@@ -2,7 +2,7 @@
 
 OmniDoc is a free-to-use office suite for Windows, macOS and Linux. It edits documents, spreadsheets, presentations and PDFs on your own computer, and it also offers free whole-document translation and free structured extraction in the browser.
 
-[Website](https://omnidoc.top/) · [Download](https://download.omnidoc.top/) · [Developer documentation](https://docs.omnidoc.top/) · [MCP server](https://github.com/lamg-Chen/omnidoc-mcp) · [中文](#omnidoc-中文)
+[Website](https://omnidoc.top/) · [Download](https://download.omnidoc.top/) · [Developer documentation](https://docs.omnidoc.top/) · [MCP server](https://github.com/lamg-Chen/omnidoc-mcp) · [中文](#omnidoc-中文) · [日本語](https://omnidoc.top/ja/) · [Bahasa Melayu](https://omnidoc.top/ms/) · [Product Family](https://omnicoder.org/omnidoc/) · [Wikidata](https://www.wikidata.org/wiki/Q142268585)
 
 ## What is OmniDoc (至译)?
 

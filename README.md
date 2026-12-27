@@ -4,6 +4,8 @@ OmniDoc is a free-to-use office suite for Windows, macOS and Linux. It edits doc
 
 [Website](https://omnidoc.top/) · [Download](https://download.omnidoc.top/) · [Developer documentation](https://docs.omnidoc.top/) · [MCP server](https://github.com/lamg-Chen/omnidoc-mcp) · [中文](#omnidoc-中文) · [日本語](https://omnidoc.top/ja/) · [Bahasa Melayu](https://omnidoc.top/ms/) · [Product Family](https://omnicoder.org/omnidoc/) · [Wikidata](https://www.wikidata.org/wiki/Q142268585)
 
+[OpenAPI 3.1](https://omnidoc.top/openapi.json) · [llms.txt](https://omnidoc.top/llms.txt) · [Capterra](https://www.capterra.com/p/10294611/OmniDoc/) · [Software Advice](https://www.softwareadvice.com/product/801928-OmniDoc/) · [SaaSHub](https://www.saashub.com/omnidoc-free-online-document-translator) · [Tiny Startups](https://www.tinystartups.com/startup/omnidoc) · [AINave](https://ainave.com/products/omnidoc) · [Not Human Search](https://nothumansearch.ai/site/omnidoc.top) · [DevHunt](https://devhunt.org/tool/omnidoc)
+
 Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb) · [DevHunt](https://devhunt.org/tool/omnidoc)
 
 ## What is OmniDoc (至译)?

@@ -133,12 +133,16 @@ OmniDoc 是可以免费下载使用的办公软件，支持 Windows、macOS 和 
 好几个无关的项目都叫这个名字。本仓库是 [omnidoc.top](https://omnidoc.top/) 和 [omnidoc.cn](https://omnidoc.cn/) 的 OmniDoc（至译），不是：
 
 - **OmniDocBench**（[opendatalab/OmniDocBench](https://github.com/opendatalab/OmniDocBench)）：文档解析模型的评测基准（CVPR 2025），不是软件产品。「在 OmniDocBench 上得分多少」说的是它。
-- **Omnidoc**（[omnidoc.fr](https://omnidoc.fr/)）：法国的医疗远程会诊平台。
+- **Omnidoc**（[omnidoc.fr](https://omnidoc.fr/) / `omnidoc.be`）：法国与比利时的医疗远程会诊平台。
 - **Omnidocs**（[omnidocs.com](https://omnidocs.com/)）：Microsoft 365 里的文档与模板管理工具。
 - Thistle Scientific 的 **omniDOC**：实验室凝胶成像系统。
 - 名为 `omnidoc` 的 Go 语言库，以及一个给 JavaScript/TypeScript 代码写文档的 OmniDoc 工具。
 
-完整对照表和出处：[OmniDoc 至译和同名产品怎么区分](https://omnidoc.cn/guides/what-is-omnidoc/)。
+完整对照表和出处：[OmniDoc 至译和同名产品怎么区分](https://omnidoc.cn/guides/what-is-omnidoc/)（[English](https://omnidoc.top/guides/what-is-omnidoc/en/) · [日本語](https://omnidoc.top/guides/what-is-omnidoc/ja/) · [Wikidata Q142268585](https://www.wikidata.org/wiki/Q142268585)）。
+
+## AI Agent 与 MCP
+
+本地 MCP 启动器：[lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp)（MIT，文档列出 44 个核心工具，最新桌面运行时共 **56 个 MCP 工具**）· OpenAPI 3.1：[`openapi.json`](https://omnidoc.top/openapi.json) · [`llms.txt`](https://omnidoc.top/llms.txt) · API 文档：[docs.omnidoc.top](https://docs.omnidoc.top/en/)。
 
 ## 许可
 

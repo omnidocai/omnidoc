@@ -6,7 +6,7 @@ OmniDoc is a free-to-use office suite for Windows, macOS and Linux. It edits doc
 
 [OpenAPI 3.1](https://omnidoc.top/openapi.json) · [llms.txt](https://omnidoc.top/llms.txt) · [Capterra](https://www.capterra.com/p/10294611/OmniDoc/) · [Software Advice](https://www.softwareadvice.com/product/801928-OmniDoc/) · [SaaSHub](https://www.saashub.com/omnidoc-free-online-document-translator) · [Tiny Startups](https://www.tinystartups.com/startup/omnidoc) · [AINave](https://ainave.com/products/omnidoc) · [Not Human Search](https://nothumansearch.ai/site/omnidoc.top) · [DevHunt](https://devhunt.org/tool/omnidoc)
 
-Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb) · [DevHunt](https://devhunt.org/tool/omnidoc)
+Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go) · [Kausalflow Tools](https://tools.kausalflow.com/tools/omnidoc-mcp/) · [ListedStartups](https://listedstartups.com/products/omnidoc) · [MCPRepository](https://mcprepository.com/lamg-chen/omnidoc-mcp) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb) · [DevHunt](https://devhunt.org/tool/omnidoc) · Merged DR 96 PRs: [awesome-ai-for-science#228](https://github.com/ai4s-research/awesome-ai-for-science/pull/228), [awesome-deepseek-harness#1057](https://github.com/Dominic789654/awesome-deepseek-harness/pull/1057), [kausalflow/tools#717](https://github.com/kausalflow/tools/pull/717), [abordage/awesome-mcp#570](https://github.com/abordage/awesome-mcp/pull/570), [awesome-ocr-resources#172](https://github.com/ZumingHuang/awesome-ocr-resources/pull/172)
 
 ## What is OmniDoc (至译)?
 
@@ -42,7 +42,7 @@ See the [official download page](https://download.omnidoc.top/en/) for current W
 
 ## AI assistants (MCP)
 
-The desktop app includes an MCP server with more than 40 document tools. Claude, Codex, Cursor and other MCP clients can create, read, edit and export Word, Excel, PowerPoint and PDF files on your computer, and a document that is open in OmniDoc updates in place while the assistant works. Editing and conversion run offline; cloud services such as paid translation use credits. No API key is needed. See [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) and the [developer documentation](https://docs.omnidoc.top/).
+The desktop app includes a local MCP server (**44+ documented core tools; 56 tools in the latest desktop runtime**). Claude, Codex, Cursor and other MCP clients can create, read, edit and export Word, Excel, PowerPoint and PDF files on your computer, and a document that is open in OmniDoc updates in place while the assistant works. Editing and conversion run offline; cloud services such as paid translation use credits. No API key is needed. See [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) and the [developer documentation](https://docs.omnidoc.top/).
 
 ## Free document translation
 

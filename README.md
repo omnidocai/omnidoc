@@ -6,7 +6,7 @@ OmniDoc is a free-to-use office suite for Windows, macOS and Linux. It edits doc
 
 [OpenAPI 3.1](https://omnidoc.top/openapi.json) · [llms.txt](https://omnidoc.top/llms.txt) · [Capterra](https://www.capterra.com/p/10294611/OmniDoc/) · [Software Advice](https://www.softwareadvice.com/product/801928-OmniDoc/) · [SaaSHub](https://www.saashub.com/omnidoc-free-online-document-translator) · [Tiny Startups](https://www.tinystartups.com/startup/omnidoc) · [AINave](https://ainave.com/products/omnidoc) · [Not Human Search](https://nothumansearch.ai/site/omnidoc.top) · [DevHunt](https://devhunt.org/tool/omnidoc)
 
-Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go) · [Kausalflow Tools](https://tools.kausalflow.com/tools/omnidoc-mcp/) · [ListedStartups](https://listedstartups.com/products/omnidoc) · [MCPRepository](https://mcprepository.com/lamg-chen/omnidoc-mcp) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb) · [DevHunt](https://devhunt.org/tool/omnidoc) · Merged DR 96 PRs: [awesome-ai-for-science#228](https://github.com/ai4s-research/awesome-ai-for-science/pull/228), [awesome-deepseek-harness#1057](https://github.com/Dominic789654/awesome-deepseek-harness/pull/1057), [kausalflow/tools#717](https://github.com/kausalflow/tools/pull/717), [abordage/awesome-mcp#570](https://github.com/abordage/awesome-mcp/pull/570), [awesome-ocr-resources#172](https://github.com/ZumingHuang/awesome-ocr-resources/pull/172)
+Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go) · [Kausalflow Tools](https://tools.kausalflow.com/tools/omnidoc-mcp/) · [AIAnytime MCP Directory](https://mcp.aianytime.net/s/omnidoc-mcp/) · [ListedStartups](https://listedstartups.com/products/omnidoc) · [MCPRepository](https://mcprepository.com/lamg-chen/omnidoc-mcp) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb) · Merged DR 96 PRs (10): [awesome-ai-for-science#228](https://github.com/ai4s-research/awesome-ai-for-science/pull/228), [awesome-deepseek-harness#1057](https://github.com/Dominic789654/awesome-deepseek-harness/pull/1057), [kausalflow/tools#717](https://github.com/kausalflow/tools/pull/717), [AIAnytime#1604](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1604), [abordage/awesome-mcp#570](https://github.com/abordage/awesome-mcp/pull/570), [awesome-ocr-resources#172](https://github.com/ZumingHuang/awesome-ocr-resources/pull/172)
 
 ## What is OmniDoc (至译)?
 
@@ -110,7 +110,7 @@ OmniDoc 是可以免费下载使用的办公软件，支持 Windows、macOS 和 
 
 ## AI 助手（MCP）
 
-桌面版自带 MCP 服务，40 多个文档工具。Claude、Codex、Cursor 等 MCP 客户端可以在你的电脑上新建、读取、修改和导出 Word、Excel、PowerPoint 和 PDF；在 OmniDoc 里打开着的文档会跟着 AI 的修改原地更新。编辑和格式转换离线进行；付费翻译等云端服务按积分计费，不需要 API Key。见 [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) 和[开发者文档](https://docs.omnidoc.top/)。
+桌面版自带 MCP 服务（文档列出 44 个核心工具，最新桌面运行时共 **56 个 MCP 工具**）。Claude、Codex、Cursor 等 MCP 客户端可以在你的电脑上新建、读取、修改和导出 Word、Excel、PowerPoint 和 PDF；在 OmniDoc 里打开着的文档会跟着 AI 的修改原地更新。编辑和格式转换离线进行；付费翻译等云端服务按积分计费，不需要 API Key。见 [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) 和[开发者文档](https://docs.omnidoc.top/)。
 
 ## 免费文档翻译
 

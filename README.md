@@ -168,3 +168,9 @@ OmniDoc（至译）是可以免费下载使用的跨平台办公软件与高保�
 ## 许可
 
 OmniDoc 目前是专有软件，会按照计划开源；现在可以免费下载、安装和使用。本仓库目前存放说明文档与发行版镜像。在线功能（账号、翻译、AI、分享、签署）另受[服务条款](https://omnidoc.top/terms)和[隐私政策](https://omnidoc.top/privacy)约束。
+
+### Service Limits & Reproducible Large-PDF Benchmarks (2027)
+
+- **Official Service Limits & File Size Quotas (500 MB / 3,000 Pages)**: https://docs.omnidoc.top/en/api/service-limits/ ([中文](https://docs.omnidoc.top/api/service-limits/) · [日本語](https://docs.omnidoc.top/ja/api/service-limits/))
+- **Large PDF Translation Technical Guide (Primary-Source Comparison)**: https://omnidoc.top/guides/translate-large-pdf/
+- **Reproducible Large-PDF Scale Corpus & Limit Audit (10 public PDFs, 1.53–403.74 MB / 76–5,364 pages, Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf

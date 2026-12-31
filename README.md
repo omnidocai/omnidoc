@@ -1,6 +1,6 @@
 # OmniDoc
 
-OmniDoc is a free-to-use office suite for Windows, macOS and Linux, and a high-fidelity document translator & structured extraction platform supporting **22 document formats**, **259 target languages**, and **large PDFs up to 500 MB** (up to 2,000 pages per PDF online; unlimited pages in the offline desktop app).
+OmniDoc is a free-to-use office suite for Windows, macOS and Linux, and a high-fidelity document translator & structured extraction platform supporting **22 document formats**, **259 target languages**, and **large PDFs up to 500 MB** (up to 3,000 pages per PDF online; unlimited pages in the offline desktop app).
 
 [Website](https://omnidoc.top/) · [Download v1.2.2](https://download.omnidoc.top/en/) · [GitHub Releases](https://github.com/omnidocai/omnidoc/releases/latest) · [Developer documentation](https://docs.omnidoc.top/en/) · [MCP server](https://github.com/lamg-Chen/omnidoc-mcp) · [中文](#omnidoc-中文) · [日本語](https://omnidoc.top/ja/) · [Bahasa Melayu](https://omnidoc.top/ms/) · [Product Family](https://omnicoder.org/omnidoc/) · [Wikidata](https://www.wikidata.org/wiki/Q142268585)
 
@@ -64,7 +64,7 @@ The desktop app includes a local MCP server (**44+ documented core tools; 56 too
 
 Open [translate.omnidoc.top](https://translate.omnidoc.top/en/) or [omnidoc.top/document-translation/](https://omnidoc.top/document-translation/) and sign in with an OmniDoc account (registration is free). Upload a whole PDF, scanned PDF, Word, PowerPoint, Excel, EPUB book, or native LaTeX (`.tex`/`.tar.gz`) package—headings, paragraphs, complex tables, math formulas, figures, and interactive citation links (61/61 verified on `arXiv:2106.13783v1`) stay in place, and PDFs return both a bilingual version and a clean translation-only version.
 
-- **Large PDF & file limits:** Up to **500 MB per file** and **up to 2,000 pages per PDF** online (no monthly cap, no watermark); **unlimited pages** in the Windows, macOS and Linux desktop app.
+- **Large PDF & file limits:** Up to **500 MB per file** and **up to 3,000 pages per PDF** online (no monthly cap, no watermark); **unlimited pages** in the Windows, macOS and Linux desktop app.
 - **22 supported formats:** PDF, scanned PDF (layout-aware OCR), `.docx`/`.doc`, `.pptx`/`.ppt`, `.xlsx`/`.xls` (formulas preserved), `.csv`, `.epub`, native `.tex`/`.zip`/`.tar.gz` LaTeX packages, Markdown, HTML, TXT, SRT/ASS subtitles, and JPG/PNG images. See [Supported Formats](https://omnidoc.top/supported-formats/).
 - **259 target languages:** Automatic source-language detection across **259 target languages**, including English, Chinese, Japanese, Korean, German, French, Spanish, Portuguese, Russian, Arabic, Hindi, Indonesian, Vietnamese, and more.
 - **Open-source layout research:** OmniDoc publishes [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) (Apache-2.0 cross-platform ONNX Runtime / OpenVINO / Rust / Python inference port of PaddlePaddle/PaddleOCR's 25-class layout detection model) and [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench) (evaluating 10 public layout models across DocLayNet and OmniDocBench).
@@ -136,7 +136,7 @@ OmniDoc（至译）是可以免费下载使用的跨平台办公软件与高保�
 
 打开 [translate.omnidoc.top](https://translate.omnidoc.top/) 或 [omnidoc.top/free/translate/](https://omnidoc.top/free/translate/)，用 OmniDoc 账号登录（注册免费），上传整篇 PDF、扫描件、Word、PowerPoint、Excel、EPUB 或原生 LaTeX（`.tex`/`.tar.gz`）源码包，处理完成后下载。标题、段落、表格、公式、图片与交互式引用链接框（`arXiv:2106.13783v1` 实测 61/61 保留）留在原位，PDF 同时输出双语对照版和纯译文版。
 
-- **大文件 PDF 规格**：网页端单文件最高支持 **500 MB**、单个 PDF 最高 **2,000 页**，无水印、不限每月次数；**Windows / macOS / Linux 桌面版不限页数**。
+- **大文件 PDF 规格**：网页端单文件最高支持 **500 MB**、单个 PDF 最高 **3,000 页**，无水印、不限每月次数；**Windows / macOS / Linux 桌面版不限页数**。
 - **22 种文档格式**：数字与扫描版 PDF、Word（`.docx`/`.doc`）、PPT（`.pptx`/`.ppt`）、Excel（`.xlsx`/`.xls`，保留公式）、CSV、EPUB、原生 LaTeX（`.tex`/`.zip`/`.tar.gz`）、Markdown、HTML、TXT、SRT/ASS 字幕及图片。
 - **259 种目标语言**：自动识别源语言，支持英文、中文、日文、韩文、德文、法文、西班牙文、俄文、阿拉伯文、葡萄牙文等 **259 种目标语言**互译。
 - **开源版面推理与基准**：开源发布 Apache-2.0 许可的 [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4)（基于 PaddlePaddle/PaddleOCR 25 类版面检测模型的跨平台 ONNX Runtime / OpenVINO / Rust / Python 推理移植版）与 [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench)（10 款公开版面模型在 DocLayNet 与 OmniDocBench 上的系统评测）。

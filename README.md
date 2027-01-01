@@ -174,3 +174,15 @@ OmniDoc 目前是专有软件，会按照计划开源；现在可以免费下载
 - **Official Service Limits & File Size Quotas (500 MB / 3,000 Pages)**: https://docs.omnidoc.top/en/api/service-limits/ ([中文](https://docs.omnidoc.top/api/service-limits/) · [日本語](https://docs.omnidoc.top/ja/api/service-limits/))
 - **Large PDF Translation Technical Guide (Primary-Source Comparison)**: https://omnidoc.top/guides/translate-large-pdf/
 - **Reproducible Large-PDF Scale Corpus & Limit Audit (10 public PDFs, 1.53–403.74 MB / 76–5,364 pages, Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf
+
+### Official Microsoft Store Windows Apps
+
+| App | Focus | Microsoft Store |
+| :--- | :--- | :--- |
+| **OmniDoc Desktop** | Full local office suite + unlimited-page document translator | [9NV8D4H92Z70](https://apps.microsoft.com/detail/9NV8D4H92Z70) |
+| **Academic Paper Translator** | Two-column arXiv PDFs, math equations, native LaTeX & references | [9N8VB98MC9XT](https://apps.microsoft.com/detail/9N8VB98MC9XT) |
+| **Scanned PDF Translator** | Layout-aware OCR translation for scanned/image PDFs | [9N5F7Q57895D](https://apps.microsoft.com/detail/9N5F7Q57895D) |
+| **Dynamic Document Studio** | Interactive `.udoc` HTML documents, charts & equations | [9MTC4ZPKH7PN](https://apps.microsoft.com/detail/9MTC4ZPKH7PN) |
+| **SRT Subtitle Translator** | Context-aware bilingual subtitle translation | [9NLMCL6ZQW7K](https://apps.microsoft.com/detail/9NLMCL6ZQW7K) |
+| **PDF转Markdown / PDF转HTML** | Structured PDF-to-Markdown/HTML conversion | [9MZF8QMJVN5P](https://apps.microsoft.com/detail/9MZF8QMJVN5P) · [9MW9VM3JKBD2](https://apps.microsoft.com/detail/9MW9VM3JKBD2) |
+| **中文专业翻译专版** | 原版排版 / 双语对照 / 扫描件 / AI论文精准翻译 | [9NCT816VTSWS](https://apps.microsoft.com/detail/9NCT816VTSWS) · [9PDZ7JJCX902](https://apps.microsoft.com/detail/9PDZ7JJCX902) · [9MTHRTM5TNPQ](https://apps.microsoft.com/detail/9MTHRTM5TNPQ) · [9NQ19R43B19S](https://apps.microsoft.com/detail/9NQ19R43B19S) |

@@ -22,6 +22,8 @@ Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Z
 
 ## Download & Package Managers (v1.2.2)
 
+- **Android (Google Play Closed Beta — 2 steps, 178 countries):** 1) [Join Google Group](https://groups.google.com/g/omnidoc-android-testers) → 2) [Opt-in & Install on Google Play](https://play.google.com/apps/testing/top.omnidoc.app)
+
 Download signed Windows, macOS, and Linux installers with published `SHA256SUMS.txt` from [GitHub Releases (`v1.2.2`)](https://github.com/omnidocai/omnidoc/releases/latest) or the [official download page](https://download.omnidoc.top/en/).
 
 **Windows (Scoop)** — [omnidocai/scoop-bucket](https://github.com/omnidocai/scoop-bucket):

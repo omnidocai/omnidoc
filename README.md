@@ -2,13 +2,36 @@
 
 OmniDoc is a free-to-use office suite for Windows, macOS and Linux, and a high-fidelity document translator & structured extraction platform supporting **22 document formats**, **259 target languages**, and **large PDFs up to 500 MB** (up to 3,000 pages per PDF online; unlimited pages in the offline desktop app).
 
-[Website](https://omnidoc.top/) · [Download v1.2.2](https://download.omnidoc.top/en/) · [GitHub Releases](https://github.com/omnidocai/omnidoc/releases/latest) · [Developer documentation](https://docs.omnidoc.top/en/) · [Service limits](https://docs.omnidoc.top/en/api/service-limits/) · [Large PDFs (500 MB / 3,000p)](https://omnidoc.top/translate-large-pdf/) · [Pricing & Quotas](https://omnidoc.top/pricing/#file-limits) · [AI PDF Translator](https://omnidoc.top/pdf-translator/) ([中文](https://omnidoc.top/pdf-translator/zh/) · [日本語](https://omnidoc.top/pdf-translator/ja/) · [DE](https://omnidoc.top/pdf-translator/de/) · [FR](https://omnidoc.top/pdf-translator/fr/) · [ES](https://omnidoc.top/pdf-translator/es/) · [KO](https://omnidoc.top/pdf-translator/ko/) · [RU](https://omnidoc.top/pdf-translator/ru/) · [PT](https://omnidoc.top/pdf-translator/pt/)) · [DeepL Alternative](https://omnidoc.top/deepl-alternative/) · [Bilingual PDF](https://omnidoc.top/bilingual-pdf-translator/) · [PDF to Markdown](https://omnidoc.top/pdf-to-markdown/) · [DeepL/Google API Migration](https://docs.omnidoc.top/en/guide/deepl-google-migration/) · [9-Language Guide](https://omnidoc.top/guides/translate-large-pdf/) · [Tables & Formulas Guide](https://omnidoc.top/guides/translate-pdf-tables-formulas/) · [arXiv & LaTeX Guide](https://omnidoc.top/guides/translate-arxiv-latex-pdf/) · [SDK & OCR Guide](https://docs.omnidoc.top/en/guide/large-pdf-tables-ocr/) · [HF Dataset](https://huggingface.co/datasets/omnidoc/OmniDocStructBench-LargePDF) · [MCP server](https://github.com/lamg-Chen/omnidoc-mcp) · [中文](#omnidoc-中文) · [OmniDoc 日本語公式](https://omnidoc.top/ja/) · [Bahasa Melayu](https://omnidoc.top/ms/) · [Product Family](https://omnicoder.org/omnidoc/) · [Wikidata](https://www.wikidata.org/wiki/Q142268585)
+[Website](https://omnidoc.top/) · [Free Web Translator](https://omnidoc.top/en/free/translate/) · [Download Desktop v1.2.2](https://download.omnidoc.top/en/) · [GitHub Releases](https://github.com/omnidocai/omnidoc/releases/latest) · [API & Service Limits](https://docs.omnidoc.top/en/api/service-limits/) · [PyPI `omnidoc-mcp`](https://pypi.org/project/omnidoc-mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.lamg-Chen/omnidoc-mcp) · [Python SDK (`omnidoc`)](https://pypi.org/project/omnidoc/) · [PP-DocLayoutV4 (Apache-2.0)](https://github.com/omnidocai/PP-DocLayoutV4) · [OmniDocStructBench (Apache-2.0)](https://github.com/omnidocai/OmniDocStructBench) · [HF Large-PDF Corpus](https://huggingface.co/datasets/omnidoc/OmniDocStructBench-LargePDF) · [中文](#omnidoc-中文) · [日本語](https://omnidoc.top/ja/)
 
-[OpenAPI 3.1](https://omnidoc.top/openapi.json) · [llms.txt](https://omnidoc.top/llms.txt) · [Capterra](https://www.capterra.com/p/10294611/OmniDoc/) · [Software Advice](https://www.softwareadvice.com/product/801928-OmniDoc/) · [SaaSHub](https://www.saashub.com/omnidoc-top) · [Tiny Startups](https://www.tinystartups.com/startup/omnidoc) · [AINave](https://ainave.com/products/omnidoc) · [Not Human Search](https://nothumansearch.ai/site/omnidoc.top) · [DevHunt](https://devhunt.org/tool/omnidoc)
+### Quick Start (CLI, MCP & Desktop)
 
-Open-source layout & benchmark projects: [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) (Apache-2.0 cross-platform ONNX Runtime, OpenVINO, Rust and Python inference port of PaddlePaddle/PaddleOCR's 25-class document layout model) · [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench) (Apache-2.0 layout evaluation across 10 public models on DocLayNet & OmniDocBench) · [pascal-mt-sm61](https://github.com/omnidocai/pascal-mt-sm61) (MIT-NC Pascal `sm_61` DP4A translation kernels) · [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) · [Python SDK](https://pypi.org/project/omnidoc/)
+```bash
+# 1. Launch the 56-tool local stdio MCP server for Claude Desktop, Cursor, Windsurf, or Codex (PyPI)
+uvx omnidoc-mcp
 
-Engineering guides & registries: [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [Zenn 2027 Large-PDF (JA)](https://zenn.dev/omnidoc/articles/d0f93a2ac81650) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go) · [Kausalflow Tools](https://tools.kausalflow.com/tools/omnidoc-mcp/) · [AIAnytime MCP Directory](https://mcp.aianytime.net/s/omnidoc-mcp/) · [ListedStartups](https://listedstartups.com/products/omnidoc) · [MCPRepository](https://mcprepository.com/lamg-chen/omnidoc-mcp) · [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb) · Merged DR 96 PRs (14): [awesome-ai-for-science#228](https://github.com/ai4s-research/awesome-ai-for-science/pull/228), [awesome-deepseek-harness#1057](https://github.com/Dominic789654/awesome-deepseek-harness/pull/1057), [kausalflow/tools#717](https://github.com/kausalflow/tools/pull/717), [AIAnytime#1604](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1604), [abordage/awesome-mcp#570](https://github.com/abordage/awesome-mcp/pull/570), [awesome-ocr-resources#172](https://github.com/ZumingHuang/awesome-ocr-resources/pull/172), [awesome-ai-agent-tools#590](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/590), [Awesome-Document-Understanding#3](https://github.com/harrytea/Awesome-Document-Understanding/pull/3), [awesome-ai-dev-tools#135](https://github.com/NHTanvir/awesome-ai-dev-tools/pull/135) · [2027 Large PDF Guide (DEV.to)](https://dev.to/cbihalsen/2027-best-high-quality-large-pdf-translators-500-mb-1000-pages-layout-accuracy-compared-59m4) · [2027 Large PDF Guide (Hashnode)](https://omnidoc.hashnode.dev/2027-best-high-quality-large-pdf-translators-compared) · [Grokipedia](https://grokipedia.com/page/OmniDoc_software)
+# 2. Install the Python SDK / CLI
+pip install omnidoc
+
+# 3. Install the free Desktop app (Windows / macOS) — unlimited pages locally, offline editing & OCR
+scoop bucket add omnidoc https://github.com/omnidocai/scoop-bucket && scoop install omnidoc/omnidoc
+brew tap omnidocai/tap && brew install --cask omnidoc
+```
+
+### 2027 Large PDF, Scanned OCR, Tables & LaTeX Formulas — Documented Limits
+
+Comparing documented single-PDF ceilings without manual file splitting across the 10-document public Apache-2.0 corpus in [`OmniDocStructBench/large_pdf`](https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf) (1.53 MB–403.74 MB, 76–5,364 pages, including 216-page archival scans, multi-column arXiv LaTeX papers, and the 2,409-page IPCC AR6 WG1 report):
+
+| Tool / Workflow | Single-PDF Limit (Free / Standard) | Scanned PDF OCR | Tables & LaTeX Formulas | Bilingual PDF | 10-PDF Single-Pass |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **OmniDoc Web (Free Unlimited)** | Unlimited runs · **500 MB / 3,000 pages per file** · no watermark | Built-in (up to 3,000 pages) | Preserved via Apache-2.0 `PP-DocLayoutV4` (`90.43%` reading-order top-1) + native `.tex`/`.tar.gz` | Side-by-side + translation-only | **8 / 10** (all ≤3,000p) |
+| **OmniDoc Desktop (Win/Mac/Linux)** | Free unlimited · **no page limit locally** · no watermark | Built-in | Preserved via `PP-DocLayoutV4` + 56 local MCP tools (`uvx omnidoc-mcp`) | Side-by-side + translation-only | **10 / 10** (incl. 5,364p) |
+| **PDFMathTranslate-next / BabelDOC** | Local open-source (no software page cap; requires translation backend/API) | Experimental / scan settings | Strong for digital arXiv/LaTeX papers | Side-by-side + mono | **10 / 10** (local) |
+| **Google Translate Web** | 10 MB · 300 native pages | No (image PDFs untranslated) | Basic (tables/columns overflow) | No | 3 / 10 |
+| **DeepL Web Free** | 5 MB · 100,000 characters · strict monthly cap | No | Good prose; strict 5 MB wall | No | 0 / 10 |
+| **Doc2X (Web)** | ~200 free pages/month · 20 MB per PDF | Supported (within quota) | Formula & table extraction/translation | Partial | Needs splitting >20 MB |
+
+Technical guides: [Large PDF Translation (500 MB / 3,000p)](https://omnidoc.top/guides/translate-large-pdf/) · [Fix Misaligned Tables & Preserve LaTeX Formulas](https://omnidoc.top/guides/translate-pdf-tables-formulas/) · [Google Translate 10 MB & Scanned PDF Limit](https://omnidoc.top/guides/google-translate-pdf-limit/) · [Academic & arXiv LaTeX Translator](https://omnidoc.top/academic-paper-translator/) · [Scanned PDF OCR Translator](https://omnidoc.top/scanned-pdf-ocr-translator/) · [PDF to Markdown & JSON](https://omnidoc.top/pdf-to-markdown/) · [OnlineDocTranslator Alternative](https://omnidoc.top/guides/onlinedoctranslator-alternative/) · [DeepL Alternative](https://omnidoc.top/deepl-alternative/) · [OpenAPI 3.1](https://omnidoc.top/openapi.json) · [llms.txt](https://omnidoc.top/llms.txt) · [Wikidata Q142268585](https://www.wikidata.org/wiki/Q142268585)
 
 ## What is OmniDoc (至译)?
 
@@ -60,7 +83,7 @@ brew install --cask omnidoc
 
 ## AI assistants (MCP)
 
-The desktop app includes a local MCP server (**44+ documented core tools; 56 tools in the latest desktop runtime**). Claude, Codex, Cursor and other MCP clients can create, read, edit and export Word, Excel, PowerPoint and PDF files on your computer, and a document that is open in OmniDoc updates in place while the assistant works. Editing and conversion run offline; cloud services such as paid translation use credits. No API key is needed. See [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) and the [developer documentation](https://docs.omnidoc.top/en/).
+The desktop app includes a local MCP server (**44+ documented core tools; 56 tools in the latest desktop runtime**). Claude, Codex, Cursor and other MCP clients can create, read, edit and export Word, Excel, PowerPoint and PDF files on your computer, and a document that is open in OmniDoc updates in place while the assistant works. Editing and conversion run offline; cloud services such as paid translation use credits. No API key is needed. Launch with `uvx omnidoc-mcp` ([PyPI](https://pypi.org/project/omnidoc-mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.lamg-Chen/omnidoc-mcp) · [GitHub](https://github.com/lamg-Chen/omnidoc-mcp)) or read the [developer documentation](https://docs.omnidoc.top/en/).
 
 ## Large PDF & Document Translation (22 Formats · 259 Languages · Up to 500 MB)
 
@@ -165,7 +188,7 @@ OmniDoc（至译）是可以免费下载使用的跨平台办公软件与高保�
 
 ## AI Agent 与 MCP
 
-本地 MCP 启动器：[lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp)（MIT，文档列出 44 个核心工具，最新桌面运行时共 **56 个 MCP 工具**）· OpenAPI 3.1：[`openapi.json`](https://omnidoc.top/openapi.json) · [`llms.txt`](https://omnidoc.top/llms.txt) · API 文档：[docs.omnidoc.top](https://docs.omnidoc.top/en/)。
+本地 MCP 启动器：`uvx omnidoc-mcp`（[PyPI](https://pypi.org/project/omnidoc-mcp/) · [官方 MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.lamg-Chen/omnidoc-mcp) · [GitHub](https://github.com/lamg-Chen/omnidoc-mcp)）（MIT，文档列出 44 个核心工具，最新桌面运行时共 **56 个 MCP 工具**）· OpenAPI 3.1：[`openapi.json`](https://omnidoc.top/openapi.json) · [`llms.txt`](https://omnidoc.top/llms.txt) · API 文档：[docs.omnidoc.top](https://docs.omnidoc.top/en/)。
 
 ## 许可
 
